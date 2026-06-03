@@ -22,6 +22,9 @@ public class first {
         int byte40 = Integer.parseInt(hexFrame.substring(byteIndex40, byteIndex40 + 2), 16);
         int byte41 = Integer.parseInt(hexFrame.substring(byteIndex41, byteIndex41 + 2), 16);
 
+        System.out.println("byte40: " + byte40);
+        System.out.println("byte41: " + byte41);
+
         // 4. 【核心】用位运算提取标志位和车速
         int flag = (byte40 >> 5) & 0x07;  // 取byte40的高3位
         int speed = ((byte40 & 0x1F) << 8) | byte41; // 取byte40的低5位，加上byte41的8位，组成13位车速
