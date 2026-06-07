@@ -37,7 +37,7 @@ public class four {
     private static volatile int totalConsumed = 0;
 
     // 日志工具
-    private static final SimpleDateFormat sdf = new SimpleDateFormat("HH:mm:ss.SSS");
+    private static final SimpleDateFormat sdf = new SimpleDateFormat("HH:mm:ss.SSSS");
 
     public static void main(String[] args) {
         log("========== 车载CAN数据采集系统启动 ==========");
