@@ -82,6 +82,8 @@ public class four {
 
         producer.start();
 
+        // 装饰器模式 ：
+        // FileWriter提供了“写入到文件” 这个基础能力，而 PrintWriter在其之上提供了“方便地格式化输出” 这个增强能力
         // 主线程作为消费者
         try (PrintWriter writer = new PrintWriter(new FileWriter("can_system_output.log"))) {
             writer.println("时间 | 帧序号 | 标志位 | 车速(km/h) | 原始数据");
